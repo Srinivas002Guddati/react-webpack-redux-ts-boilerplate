@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES6",                          // Output modern JavaScript
+    "module": "ESNext",                       // Use latest module system
+    "jsx": "react-jsx",                       // Enable React JSX transform
+    "moduleResolution": "node",              // Resolve modules like Node.js
+    "esModuleInterop": true,                 // Allow default imports from CommonJS
+    "forceConsistentCasingInFileNames": true,// Avoid casing issues across OSes
+    "strict": true,                          // Enable all strict type-checking
+    "skipLibCheck": true,                    // Skip type checks on .d.ts files
+    "sourceMap": true,                       // Generate source maps for debugging
+    "outDir": "./dist",                      // Output directory for compiled files
+    "allowSyntheticDefaultImports": true,    // Allow default imports from modules without default export
+    "resolveJsonModule": true                // Allow importing JSON files
+  },
+  "include": ["src"],                        // Include your source files
+  "exclude": ["node_modules", "dist"]        // Exclude build and dependency folders
+}
