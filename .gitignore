@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+#build
+ build/
+
+# Build output
+dist/
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+
+# Env files
+.env
