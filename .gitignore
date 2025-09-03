@@ -1,25 +1,49 @@
 # Node modules
 node_modules/
 
-#build
- build/
-
 # Build output
+build/
 dist/
+
+# Webpack artifacts
+*.LICENSE.txt
+*.webidl
 
 # Logs
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# OS-specific
+# OS-specific files
 .DS_Store
 Thumbs.db
 
-# IDEs
+# IDE settings
 .vscode/
 .idea/
 
 # TypeScript
 *.tsbuildinfo
 
-# Env files
+# Babel config (if not versioned)
+.babelrc
+.babelrc.js
+.babelrc.json
+
+# Environment variables
 .env
+.env.local
+.env.*.local
+
+# Cache and temp files
+*.cache/
+*.tmp/
+*.bak
+
+# Optional: lock files (if switching between package managers)
+# yarn.lock
+# pnpm-lock.yaml
+
+# Optional: ignore README if auto-generated or not needed in repo
+# README.md
